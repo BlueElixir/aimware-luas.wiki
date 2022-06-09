@@ -1,0 +1,56 @@
+# moonlight features preview and recommended settings
+
+## Script introduction
+This script primarily focuses on enhancing your legit cheating experience. It has some features that are not present in aimware, but are very useful when playing. At first this script was meant to be a simple indicator for when my aimbot was on and what backtrack time I had set, but later it turned out to be a fun little project to work on and, to this day, I still feel happy to deliver a script someone might find useful.
+
+Thanks for taking interest in moonlight.
+
+# Features
+## Main tab
+### Master Switch
+![image](https://user-images.githubusercontent.com/35626159/172787462-a3f6d965-a6ab-45c1-88f2-9ffedb465b99.png)
+
+The master switch is a box that, until checked, will disable all of the script's features.
+
+
+### Display Watermark
+![image](https://user-images.githubusercontent.com/35626159/172787596-c8ff592b-6d2a-49fd-a685-9e37ae7221e6.png)
+
+![image](https://user-images.githubusercontent.com/35626159/172787908-6b479216-55a9-4534-a643-7d1cd59fad83.png)
+
+Shows the moonlight watermark.
+
+### Display Logo
+![image](https://user-images.githubusercontent.com/35626159/172788043-8a8b6464-133f-406d-becb-e811257c081c.png)
+
+![image](https://user-images.githubusercontent.com/35626159/172787977-e609838e-f412-45d9-a406-594070ad129f.png)
+
+Adds the moonlight logo to the watermark.
+
+
+### Show Indicators
+![image](https://user-images.githubusercontent.com/35626159/172788855-aa4b1b17-d188-4d29-a6ec-c52abeb1fd04.png)
+
+![image](https://user-images.githubusercontent.com/35626159/172788926-ee0e2801-def6-4415-8633-97726ad453e6.png)
+
+Shows the moonlight indicators.
+
+Colour 1 - changes the colour of text "Toggles" and the top line; Default: 57, 108, 255, 255 or #396cffff
+
+Colour 2 - changes the colour of indicator text (eg. "aimbot"). Default: 255, 255, 255, 255 or #ffffffff
+
+
+### Indicator Style (hidden until you enable "Show Indicators")
+![image](https://user-images.githubusercontent.com/35626159/172789708-7cec562a-56b9-4dea-aadb-c5d0c3d9d7a0.png)
+
+Allows you to choose an indicator style.
+
+New - added in v0.5, dramatically improved in v0.7
+
+![image](https://user-images.githubusercontent.com/35626159/172790002-e55586ec-d643-4c20-9e97-697a715a1aaa.png)
+
+Old - added in v0.1
+
+![image](https://user-images.githubusercontent.com/35626159/172790082-ff88fb57-b9b9-4362-9375-e461138fe7eb.png)
+
+Enabling the Old style also gives you an option to "Draw Indicator Box" to make indicators stand out a bit more.
