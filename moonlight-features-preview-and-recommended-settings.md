@@ -63,7 +63,22 @@ Master switch for the Legit tab.
 
 ### Backtrack Weapon Group and Weapon Backtrack Time
 ![image](https://user-images.githubusercontent.com/35626159/172794808-65ab126b-aae1-4342-968b-b4ea2034e347.png)
+
 ![image](https://user-images.githubusercontent.com/35626159/172795157-d81c1a34-78a7-45e4-b1f2-5e683aa71d59.png)
 
-
 The "Backtrack Weapon Group" allows you to select a weapon group (eg. pistols or rifles) to configure backtrack time for that weapon group.
+
+### Decrease, Increase and Backtrack Change Value
+![image](https://user-images.githubusercontent.com/35626159/172795326-e2174944-eed9-4d0c-81ec-5788fb3256e9.png)
+
+Decrease is a keybox that, when pressed (or held), will decrease the backtrack time for the current weapon group.
+
+Decrease is a keybox that, when pressed (or held), will increase the backtrack time for the current weapon group.
+
+Backtrack Change Value determines by how much backtrack will be increased or decreased.
+
+
+Example:
+Your current backtrack time is 100, the Backtrack Change Value is 20.
+After you press the Decrease keybind, your backtrack time will be lowered by 20, totaling 80.
+After you press the Increase keybind 3 times, your backtrack time will be increased by 60, totaling 140.
