@@ -114,5 +114,60 @@ Enable Magnet Triggerbot. To use magnet triggerbot, set a triggerbot key in Legi
 Choose one or more weapon groups to configure backtrack for multiple weapon groups more easily.
 
 # ESP tab
-![image](https://user-images.githubusercontent.com/35626159/172802006-4b456102-b04e-4e94-a419-4d0693a3d741.png)
-![image](https://user-images.githubusercontent.com/35626159/172802134-5e3fe240-b679-4934-9a3d-e2a834e465cf.png)
+## ESP Settings
+![image](https://user-images.githubusercontent.com/35626159/172802758-677ff3aa-19c5-4ef4-9e82-b2d261d201c1.png)
+
+### ESP Toggle
+![image](https://user-images.githubusercontent.com/35626159/172802808-20ee2842-0565-40ea-a753-d0407fc106e3.png)
+<br>Toggle all of the settings in the ESP tab.
+
+### ESP When Dead
+![image](https://user-images.githubusercontent.com/35626159/172803053-36975d49-0b21-4d1e-9e05-203bb7ec1847.png)
+<br>When you die ESP is enabled, when the next round starts ESP is disabled.
+<br>You can turn on the ESP Toggle when you're alive and "ESP When Dead" will turn it off at round start.
+
+### ESP Display and ESP Flags
+![image](https://user-images.githubusercontent.com/35626159/172803705-5b46accf-5beb-4059-b274-76cd6cecf1f0.png)
+![image](https://user-images.githubusercontent.com/35626159/172803724-ae648a8e-ec81-4dc2-a360-0f3e23ea2604.png)
+
+Choose which parts of the ESP to render when ESP Toggle is enabled.
+
+### Enhance ESP Precision
+![image](https://user-images.githubusercontent.com/35626159/172803917-eb8e90a1-6ed7-47d1-b18b-0977bf827bd9.png)
+<br>Improves the ESP drawing accuracy by moving all the ESP elements closer to the model.
+
+### Item, Defuser and Bomb ESP
+![image](https://user-images.githubusercontent.com/35626159/172804067-a44fd8c2-6930-46ab-8de2-3329ed084644.png)
+<br>Show items and defusers on the ground. Also shows remaining bomb timer.
+
+## Other Settings
+![image](https://user-images.githubusercontent.com/35626159/172804201-b4617abd-d8ba-472a-98ef-01d643685d30.png)
+
+### Other ESP Toggle
+![image](https://user-images.githubusercontent.com/35626159/172804266-d2150d85-7035-40c6-925e-46bb96c70044.png)
+<br>Enables all of the settings under "Other Settings" in ESP tab.
+
+### Engine Radar
+![image](https://user-images.githubusercontent.com/35626159/172804411-86333148-9e88-41da-8810-85d82436daa7.png)
+<br>Show enemies as red dots on the CS:GO radar (not aimware radar).
+
+### Rank Reveal
+![image](https://user-images.githubusercontent.com/35626159/172804490-59fb34d0-cfef-4805-9fdb-4a61b2bc276b.png)
+<br>Show everyone's rank in the scoreboard.
+
+### Force Crosshair
+![image](https://user-images.githubusercontent.com/35626159/172804585-ddea8caa-97e2-4849-951c-151d7a9397c5.png)
+<br>Force enables your crosshair when holding snipers.
+
+### Anti-OBS and Anti-Screenshot
+![image](https://user-images.githubusercontent.com/35626159/172804700-a064ebec-2633-4306-9371-ec1402d47f0c.png)
+<br>Enables Anti-OBS and Anti-Screenshot, hiding esp features from recording software.
+
+### Share ESP with team
+![image](https://user-images.githubusercontent.com/35626159/172804881-22bc10fa-90a7-4979-9fa5-71bf513ec6b7.png)
+<br>Shares all of your ESP information with your team members. Please be careful if you don't want to give yourself away, as this setting can make it pretty obvious to other aimware users on your team that you're cheating.
+
+## Healthbar Settings
+![image](https://user-images.githubusercontent.com/35626159/172805176-22ce3f40-6e41-4072-b8a9-a7ec3b7db052.png)
+
+### Toggle Healthbar
