@@ -1,4 +1,4 @@
-## Script introduction
+# Script introduction
 This script primarily focuses on enhancing your legit cheating experience. It has some features that are not present in aimware, but are very useful when playing. At first this script was meant to be a simple indicator for when my aimbot was on and what backtrack time I had set, but later it turned out to be a fun little project to work on and, to this day, I still feel happy to deliver a script someone might find useful.
 
 Thanks for taking interest in moonlight.
