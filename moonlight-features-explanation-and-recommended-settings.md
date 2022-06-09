@@ -112,3 +112,7 @@ Enable Magnet Triggerbot. To use magnet triggerbot, set a triggerbot key in Legi
 ![image](https://user-images.githubusercontent.com/35626159/172801437-e6afbccb-d4a5-42ae-9bf0-5ec211e697c6.png)
 
 Choose one or more weapon groups to configure backtrack for multiple weapon groups more easily.
+
+# ESP tab
+![image](https://user-images.githubusercontent.com/35626159/172802006-4b456102-b04e-4e94-a419-4d0693a3d741.png)
+![image](https://user-images.githubusercontent.com/35626159/172802134-5e3fe240-b679-4934-9a3d-e2a834e465cf.png)
