@@ -54,3 +54,9 @@ Old - added in v0.1 (before v0.7 showed backtrack, but as it was reworked, the i
 ![image](https://user-images.githubusercontent.com/35626159/172790082-ff88fb57-b9b9-4362-9375-e461138fe7eb.png)
 
 Enabling the Old style also gives you an option to "Draw Indicator Box" to make indicators stand out a bit more.
+
+## Legit tab
+### Legit Toggle
+![image](https://user-images.githubusercontent.com/35626159/172794466-c370697d-a9c5-40d4-8855-524285a4688a.png)
+
+Master switch for the Legit tab.
