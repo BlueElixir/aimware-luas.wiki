@@ -262,5 +262,5 @@ It is important to note, that spamming this checkbox will most likely get you ki
 ![image](https://user-images.githubusercontent.com/35626159/172825978-8afa7f8c-ae12-44a2-a569-809b83eea5b8.png)
 <br>Buys all selected weapons and items automatically when a new round starts. Not recommended for full legit players.
 
-# Final Information
-
+# Final Information and Recommended Settings
+To be added at a later date.
