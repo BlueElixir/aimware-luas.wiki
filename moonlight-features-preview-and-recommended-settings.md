@@ -11,6 +11,9 @@ Latest wiki edit was for release v0.7. If you spot any mistakes, please let me k
 
 The master switch is a box that, until checked, will disable all of the script's features, except the ones found in the "Other" category.
 
+## Visual Interface
+![image](https://user-images.githubusercontent.com/35626159/172800783-933627fc-d943-429f-b4ad-3185887ae2ca.png)
+
 
 ### Display Watermark
 ![image](https://user-images.githubusercontent.com/35626159/172787596-c8ff592b-6d2a-49fd-a685-9e37ae7221e6.png)
@@ -58,6 +61,9 @@ Enabling the Old style also gives you an option to "Draw Indicator Box" to make 
 ![image](https://user-images.githubusercontent.com/35626159/172794466-c370697d-a9c5-40d4-8855-524285a4688a.png)
 
 Master switch for the Legit tab.
+
+## Backtrack Settings
+![image](https://user-images.githubusercontent.com/35626159/172800890-c7a332e5-2f63-4e6f-bedc-d275b0d3f039.png)
 
 ### Backtrack Weapon Group and Weapon Backtrack Time
 ![image](https://user-images.githubusercontent.com/35626159/172794808-65ab126b-aae1-4342-968b-b4ea2034e347.png)
