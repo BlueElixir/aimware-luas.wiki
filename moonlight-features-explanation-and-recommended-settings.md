@@ -171,3 +171,96 @@ Choose which parts of the ESP to render when ESP Toggle is enabled.
 ![image](https://user-images.githubusercontent.com/35626159/172805176-22ce3f40-6e41-4072-b8a9-a7ec3b7db052.png)
 
 ### Toggle Healthbar
+![image](https://user-images.githubusercontent.com/35626159/172805286-2e07a3bf-a5c8-44e6-969a-ddeb1b5747ad.png)
+<br>Disables the built-in healthbar and replaces it with a custom one.
+
+### Mode
+![image](https://user-images.githubusercontent.com/35626159/172805397-891a2b81-c4a8-4d91-b9db-d3e986df21b5.png)
+<br>Choose whether to hide, show team/enemy only or to show all players' healthbars.
+
+### HP Colours
+![image](https://user-images.githubusercontent.com/35626159/172805608-59e31f3b-7491-4bf7-957d-a7d60236a850.png)
+<br>Choose healthbar colours based on current player health.
+
+### Enemy and Team colours
+![image](https://user-images.githubusercontent.com/35626159/172805866-99eafa51-5e72-40ad-8264-5b0c3ef88529.png)
+<br>Select healthbar and health number colours for enemies and teammates.
+
+### Show Number
+![image](https://user-images.githubusercontent.com/35626159/172806206-05399a4a-96ae-47be-a93b-893e57c17d05.png)
+<br>Show the number of health remaining.
+
+### Mode
+![image](https://user-images.githubusercontent.com/35626159/172806312-b6f6a7de-430e-40e6-9390-669559631b5a.png)
+<br>Choose which side the healthbar will be drawn on.
+
+# Other tab
+## Other Settings
+![image](https://user-images.githubusercontent.com/35626159/172806485-1c325a96-a5fb-4f9d-bca5-e780ad756cea.png)
+
+### Aspect Ratio Changer
+![image](https://user-images.githubusercontent.com/35626159/172806562-097f9346-e6b6-4332-a072-d4ec70835c27.png)
+<br>Changes CS:GO's aspect ratio without changing your resolution.
+
+### Imports
+![image](https://user-images.githubusercontent.com/35626159/172806892-ad7f3c5e-c48d-4918-8303-d184909cca4b.png)
+<br>Allows you to import:
+<br>- a decent, legit viewmodel (using official CS:GO commands available in MM)
+<br>- your autoexec config from the CS:GO directory
+<br>- the moonlight menu theme (blue+black)
+
+## Fun
+![image](https://user-images.githubusercontent.com/35626159/172807309-81e4f5f9-e354-413f-9b0c-cc109b49530e.png)
+
+### Start and Stop MM Queue
+Start or stop the MM queue.
+
+## Information Settings
+![image](https://user-images.githubusercontent.com/35626159/172807490-c53b6d00-adaf-4d2e-9dea-66ba152b40a5.png)
+
+### Spectator List
+![image](https://user-images.githubusercontent.com/35626159/172823612-497b90b7-9eca-403b-a7f8-0437f8adbfb4.png)
+<br>Show the moonlight spectator list.
+Colour 1 - changes the colour of text "Spectators" and the top line; Default: 57, 108, 255, 255 or #396cffff<br>
+Colour 2 - changes the colour of spectating player name (eg. "xBlue"); Default: 255, 255, 255, 255 or #ffffffff
+
+### Toggle Avatars
+![image](https://user-images.githubusercontent.com/35626159/172823910-311cc5bd-136d-4c77-877a-4704df20583e.png)
+<br>Toggle showing spectating players' avatars.
+Colour - changes the colour of spectating players' avatars (applies a colour filter). Default: 255, 255, 255, 255 or #ffffffff
+
+### Avatar Update Mode and Update Avatars
+![image](https://user-images.githubusercontent.com/35626159/172824246-e0e32742-76e2-4c74-b426-daca2416dbc7.png)
+<br>Avatar Update Mode downloads new players' avatars on certain conditions.
+
+Example:<br>
+If "On Round Start" is enabled, the new avatars will be downloaded when a new round starts (when you enter freeze time)
+
+Speaking of freeze time, updating avatars will freeze your game, depending on how many new avatars it has to download, meaning if you join a MM competitive server 5th (5 players are still missing) and download the avatars, when the other 5 join their avatars will have to be updated.<br>
+It's important to note, that you should only use "On Player Connect/Disconnect" in official competitive/wingman matchmaking, because no new players will join and no avatars will have to be redownloaded.
+
+The Update Avatars checkbox will only be enabled if you turn on "Manual" in Avatar Update Mode.
+
+### Bomb Information
+
+#### coming in v1.0
+
+## Buy Bot
+![image](https://user-images.githubusercontent.com/35626159/172825412-3764d063-07ed-4063-9f58-1970a1a05a52.png)
+
+### Primary, Secondary, Equipment and Grenades
+![image](https://user-images.githubusercontent.com/35626159/172825717-8f26caaa-29b7-4706-8b1e-63f75cee7740.png)
+<br>Select weapons and items to purchase.
+
+### Purchase Items
+![image](https://user-images.githubusercontent.com/35626159/172825689-382537c4-6e9c-4350-979c-b1558f82eedc.png)
+<br>Buys selected weapons and items.
+
+It is important to note, that spamming this checkbox will most likely get you kicked from the server because of sending too many commands. Press it just once (or bind it to a key) and you will be fine.
+
+### Autobuy on Round Start
+![image](https://user-images.githubusercontent.com/35626159/172825978-8afa7f8c-ae12-44a2-a569-809b83eea5b8.png)
+<br>Buys all selected weapons and items automatically when a new round starts. Not recommended for full legit players.
+
+# Final Information
+
