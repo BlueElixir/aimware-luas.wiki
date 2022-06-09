@@ -60,3 +60,10 @@ Enabling the Old style also gives you an option to "Draw Indicator Box" to make 
 ![image](https://user-images.githubusercontent.com/35626159/172794466-c370697d-a9c5-40d4-8855-524285a4688a.png)
 
 Master switch for the Legit tab.
+
+### Backtrack Weapon Group and Weapon Backtrack Time
+![image](https://user-images.githubusercontent.com/35626159/172794808-65ab126b-aae1-4342-968b-b4ea2034e347.png)
+![image](https://user-images.githubusercontent.com/35626159/172795157-d81c1a34-78a7-45e4-b1f2-5e683aa71d59.png)
+
+
+The "Backtrack Weapon Group" allows you to select a weapon group (eg. pistols or rifles) to configure backtrack time for that weapon group.
