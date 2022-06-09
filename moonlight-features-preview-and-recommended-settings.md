@@ -5,12 +5,14 @@ This script primarily focuses on enhancing your legit cheating experience. It ha
 
 Thanks for taking interest in moonlight.
 
+Latest wiki edit was for release v0.7. If you spot any mistakes, please let me know.
+
 # Features
 ## Main tab
 ### Master Switch
 ![image](https://user-images.githubusercontent.com/35626159/172787462-a3f6d965-a6ab-45c1-88f2-9ffedb465b99.png)
 
-The master switch is a box that, until checked, will disable all of the script's features.
+The master switch is a box that, until checked, will disable all of the script's features, except the ones found in the "Other" category.
 
 
 ### Display Watermark
@@ -49,7 +51,7 @@ New - added in v0.5, dramatically improved in v0.7
 
 ![image](https://user-images.githubusercontent.com/35626159/172790002-e55586ec-d643-4c20-9e97-697a715a1aaa.png)
 
-Old - added in v0.1
+Old - added in v0.1 (before v0.7 showed backtrack, but as it was reworked, the indicator was removed)
 
 ![image](https://user-images.githubusercontent.com/35626159/172790082-ff88fb57-b9b9-4362-9375-e461138fe7eb.png)
 
