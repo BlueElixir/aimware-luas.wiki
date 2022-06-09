@@ -263,4 +263,6 @@ It is important to note, that spamming this checkbox will most likely get you ki
 <br>Buys all selected weapons and items automatically when a new round starts. Not recommended for full legit players.
 
 # Final Information and Recommended Settings
-To be added at a later date.
+The default backtrack settings found in the lua are what I recommend using. As for everything else, it's up to you.
+
+More information to be added at a later date.
