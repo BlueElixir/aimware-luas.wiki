@@ -79,6 +79,9 @@ Backtrack Change Value determines by how much backtrack will be increased or dec
 
 
 Example:
+
 Your current backtrack time is 100, the Backtrack Change Value is 20.
+
 After you press the Decrease keybind, your backtrack time will be lowered by 20, totaling 80.
+
 After you press the Increase keybind 3 times, your backtrack time will be increased by 60, totaling 140.
