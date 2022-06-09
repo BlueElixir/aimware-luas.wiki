@@ -101,4 +101,14 @@ If Ping Multiplier is 0.5, your ping is 100 and your backtrack value is 100, the
 How to calculate: Backtrack Value + Scoreboard Player Ping * Ping Multiplier
 
 ## Triggerbot Settings
-###Magnet Triggerbot Toggle
+![image](https://user-images.githubusercontent.com/35626159/172801101-8f2cca99-7bbf-4da5-85e7-37f8b79d7a66.png)
+
+### Magnet Triggerbot Toggle
+![image](https://user-images.githubusercontent.com/35626159/172801118-b01f3ec6-66f7-4a48-9cf2-586b11073ee6.png)
+
+Enable Magnet Triggerbot. To use magnet triggerbot, set a triggerbot key in Legit -> Triggerbot.
+
+### Triggerbot Weapons Configuration
+![image](https://user-images.githubusercontent.com/35626159/172801437-e6afbccb-d4a5-42ae-9bf0-5ec211e697c6.png)
+
+Choose one or more weapon groups to configure backtrack for multiple weapon groups more easily.
