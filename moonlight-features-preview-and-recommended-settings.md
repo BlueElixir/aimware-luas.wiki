@@ -5,9 +5,8 @@ Thanks for taking interest in moonlight.
 
 Latest wiki edit was for release v0.7. If you spot any mistakes, please let me know.
 
-# Features
-## Main tab
-### Master Switch
+# Main tab
+## Master Switch
 ![image](https://user-images.githubusercontent.com/35626159/172787462-a3f6d965-a6ab-45c1-88f2-9ffedb465b99.png)
 
 The master switch is a box that, until checked, will disable all of the script's features, except the ones found in the "Other" category.
@@ -54,8 +53,8 @@ Old - added in v0.1 (before v0.7 showed backtrack, but as it was reworked, the i
 
 Enabling the Old style also gives you an option to "Draw Indicator Box" to make indicators stand out a bit more.
 
-## Legit tab
-### Legit Toggle
+# Legit tab
+## Legit Toggle
 ![image](https://user-images.githubusercontent.com/35626159/172794466-c370697d-a9c5-40d4-8855-524285a4688a.png)
 
 Master switch for the Legit tab.
@@ -94,3 +93,6 @@ Depending on the Ping Multiplier, adds your ping to the backtrack time.
 
 If Ping Multiplier is 0.5, your ping is 100 and your backtrack value is 100, then your backtrack time will be 100 + 100 * 0.5 = 150.<br>
 How to calculate: Backtrack Value + Scoreboard Player Ping * Ping Multiplier
+
+## Triggerbot Settings
+###Magnet Triggerbot Toggle
