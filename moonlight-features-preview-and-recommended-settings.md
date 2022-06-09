@@ -35,8 +35,7 @@ Adds the moonlight logo to the watermark.
 
 Shows the moonlight indicators.
 
-Colour 1 - changes the colour of text "Toggles" and the top line; Default: 57, 108, 255, 255 or #396cffff
-
+Colour 1 - changes the colour of text "Toggles" and the top line; Default: 57, 108, 255, 255 or #396cffff<br>
 Colour 2 - changes the colour of indicator text (eg. "aimbot"). Default: 255, 255, 255, 255 or #ffffffff
 
 
