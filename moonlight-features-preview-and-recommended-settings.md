@@ -78,3 +78,11 @@ Example:<br>
 Your current backtrack time is 100, the Backtrack Change Value is 20.<br>
 After you press the Decrease keybind, your backtrack time will be lowered by 20, totaling 80.<br>
 After you press the Increase keybind 3 times, your backtrack time will be increased by 60, totaling 140.<br>
+
+### Randomise Backtrack value and Randomisation Amount
+![image](https://user-images.githubusercontent.com/35626159/172797117-fabce5aa-929b-4bfd-bc72-1eb9e3c2ede1.png)<br>
+Allows you to enable backtrack randomisation and select a custom randomisation amount.
+
+Example:<br>
+Your backtrack time is 100, the Randomisation Amount is 10.<br>
+If Randomise Backtrack Value is enabled, the backtrack value will remain unchanged, however your backtrack time will be randomised depending on the current value. In this case, it would be from 90 to 110. You can see the randomisation in effect only when looking at Legitbot -> Other -> Extra.
