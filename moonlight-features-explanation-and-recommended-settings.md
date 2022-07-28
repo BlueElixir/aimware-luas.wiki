@@ -3,7 +3,7 @@ This script primarily focuses on enhancing your legit cheating experience. It ha
 
 Thanks for taking interest in moonlight.
 
-Latest wiki edit was for release v0.7. If you spot any mistakes, please let me know.
+Latest wiki edit was for release v0.8. If you spot any mistakes, please let me know.
 
 # Main tab
 ## Master Switch
@@ -40,21 +40,7 @@ Shows the moonlight indicators.
 Colour 1 - changes the colour of text "Toggles" and the top line; Default: 57, 108, 255, 255 or #396cffff<br>
 Colour 2 - changes the colour of indicator text (eg. "aimbot"). Default: 255, 255, 255, 255 or #ffffffff
 
-
-### Indicator Style (hidden until you enable "Show Indicators")
-![image](https://user-images.githubusercontent.com/35626159/172789708-7cec562a-56b9-4dea-aadb-c5d0c3d9d7a0.png)
-
-Allows you to choose an indicator style.
-
-New - added in v0.5, dramatically improved in v0.7
-
 ![image](https://user-images.githubusercontent.com/35626159/172790002-e55586ec-d643-4c20-9e97-697a715a1aaa.png)
-
-Old - added in v0.1 (before v0.7 showed backtrack, but as it was reworked, the indicator was removed)
-
-![image](https://user-images.githubusercontent.com/35626159/172790082-ff88fb57-b9b9-4362-9375-e461138fe7eb.png)
-
-Enabling the Old style also gives you an option to "Draw Indicator Box" to make indicators stand out a bit more.
 
 # Legit tab
 ## Legit Toggle
@@ -121,6 +107,9 @@ Choose one or more weapon groups to configure backtrack for multiple weapon grou
 ![image](https://user-images.githubusercontent.com/35626159/172802808-20ee2842-0565-40ea-a753-d0407fc106e3.png)
 <br>Toggle all of the settings in the ESP tab.
 
+### Chams Toggle
+<br>Toggle your chams on and off.
+
 ### ESP When Dead
 ![image](https://user-images.githubusercontent.com/35626159/172803053-36975d49-0b21-4d1e-9e05-203bb7ec1847.png)
 <br>When you die ESP is enabled, when the next round starts ESP is disabled.
@@ -166,6 +155,14 @@ Choose which parts of the ESP to render when ESP Toggle is enabled.
 ### Share ESP with team
 ![image](https://user-images.githubusercontent.com/35626159/172804881-22bc10fa-90a7-4979-9fa5-71bf513ec6b7.png)
 <br>Shares all of your ESP information with your team members. Please be careful if you don't want to give yourself away, as this setting can make it pretty obvious to other aimware users on your team that you're cheating.
+
+## World Modulation Settings
+
+### Shadows Modulation
+<br>Changes the direction from which shadows are cast.
+
+### Fog Modulation
+<br>Changes the default fog appearance.
 
 ## Healthbar Settings
 ![image](https://user-images.githubusercontent.com/35626159/172805176-22ce3f40-6e41-4072-b8a9-a7ec3b7db052.png)
